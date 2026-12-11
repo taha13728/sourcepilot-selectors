@@ -1,0 +1,231 @@
+{
+  "version": "3.10.0",
+  "selectors": {
+    "ebaySearch": {
+      "card": [
+        "ul.srp-results > li",
+        "ul.b-list__items_nofooter > li",
+        "ul.brwrvr__item-results > li"
+      ],
+      "title": [
+        ".su-item-card__title",
+        ".s-card__title",
+        ".s-item__title",
+        ".su-card-container__title",
+        ".bsig__title__text",
+        "[role=\"heading\"]",
+        "h3"
+      ],
+      "price": [
+        ".su-item-card__price",
+        ".su-item-card__price-container",
+        ".s-card__price",
+        ".s-item__price",
+        ".su-card-container__price",
+        ".bsig__price",
+        "[class*=\"__price\"]"
+      ],
+      "caption": [
+        ".su-card-container__header .signal",
+        ".signal--recent",
+        ".signal",
+        ".s-card__caption",
+        ".s-item__caption",
+        ".su-card-container__caption"
+      ],
+      "image": [
+        ".su-image img",
+        ".s-card__image img",
+        ".s-item__image img",
+        ".su-card-container__media img",
+        "img"
+      ],
+      "badgeAnchor": [
+        ".su-card-container__content",
+        ".s-item__info",
+        ".s-item__details"
+      ],
+      "count": [
+        ".srp-controls__count-heading",
+        ".srp-controls__count",
+        "h1.srp-controls__count-heading"
+      ]
+    },
+    "ebayItem": {
+      "title": [
+        "h1.x-item-title__mainTitle",
+        "[data-testid=\"x-item-title\"] h1",
+        "h1"
+      ],
+      "titleMount": [
+        "[data-testid=\"x-item-title\"]",
+        ".x-item-title"
+      ],
+      "price": [
+        ".x-price-primary"
+      ],
+      "qtyBox": [
+        "#qtyAvailability",
+        ".x-quantity__availability"
+      ],
+      "sellerBox": [
+        ".x-sellercard-atf__info__about-seller",
+        ".x-sellercard-atf"
+      ],
+      "galleryImg": [
+        ".ux-image-carousel-item img",
+        ".ux-image-grid img"
+      ]
+    },
+    "ebayPurchase": {
+      "table": [
+        ".app-table__table",
+        "table"
+      ],
+      "card": [
+        ".app-item-card"
+      ]
+    },
+    "aliItem": {
+      "title": [
+        "h1[data-pl=\"product-title\"]",
+        "[class*=\"title--wrap\"] h1",
+        "h1"
+      ],
+      "price": [
+        "[class*=\"price-default--current\"]",
+        "[class*=\"price--currentPriceText\"]",
+        "[class*=\"price--current\"]",
+        "[class*=\"product-price-current\"]",
+        ".product-price-value",
+        "[class*=\"uniform-banner-box-price\"]",
+        "[class*=\"price--originalText\"]"
+      ],
+      "galleryImg": [
+        "[class*=\"slider--\"] img",
+        "[class*=\"image-view\"] img",
+        ".images-view-item img",
+        "[class*=\"magnifier\"] img"
+      ],
+      "specRow": [
+        "[class*=\"specification--prop\"]"
+      ],
+      "toolbarMount": [
+        "[class*=\"price-default--wrap\"]",
+        "[class*=\"price--wrap\"]",
+        "[class*=\"reviewer--wrap\"]",
+        "[class*=\"title--wrap\"]"
+      ]
+    },
+    "aliSearch": {
+      "card": [
+        "a.search-card-item"
+      ],
+      "title": [
+        "[class*=\"titleText\"]",
+        "h3"
+      ],
+      "rating": [
+        "[class*=\"starRating\"]"
+      ],
+      "discount": [
+        "[class*=\"minDiscount\"]"
+      ]
+    },
+    "amazonItem": {
+      "title": [
+        "#productTitle"
+      ],
+      "price": [
+        "#corePrice_feature_div .a-price .a-offscreen",
+        "#corePriceDisplay_desktop_feature_div .a-price .a-offscreen",
+        "#apex_desktop .priceToPay .a-offscreen",
+        "#apex_desktop .a-price .a-offscreen",
+        ".a-price .a-offscreen",
+        "#priceblock_ourprice",
+        "#priceblock_dealprice"
+      ],
+      "bullets": [
+        "#feature-bullets li span.a-list-item"
+      ],
+      "desc": [
+        "#productDescription p",
+        "#productDescription span",
+        "#aplus p",
+        "#aplus h3",
+        "#aplus h4",
+        "#aplus li"
+      ],
+      "descImg": [
+        "#aplus img",
+        "#productDescription img"
+      ]
+    },
+    "amazonSearch": {
+      "card": [
+        "div[data-component-type=\"s-search-result\"][data-asin]"
+      ],
+      "title": [
+        "h2 span",
+        "h2 a span",
+        "[data-cy=\"title-recipe\"] span"
+      ],
+      "price": [
+        ".a-price .a-offscreen"
+      ]
+    },
+    "amazonList": {
+      "row": [
+        ".sc-list-item[data-asin]",
+        "#sc-active-cart [data-asin]",
+        "#sc-saved-cart [data-asin]",
+        "li[data-itemid]"
+      ],
+      "price": [
+        ".sc-product-price",
+        ".a-price:not(.a-text-price) .a-offscreen",
+        "[id^=\"itemPrice_\"] .a-offscreen"
+      ]
+    },
+    "alibabaItem": {
+      "title": [
+        ".product-title-container h1",
+        "[class*=\"product-title\"] h1",
+        "h1[title]"
+      ],
+      "price": [
+        "[class*=\"price-item\"] [class*=\"price\"]",
+        "[class*=\"product-price\"] strong",
+        "[class*=\"price\"] strong",
+        "[class*=\"price\"]"
+      ],
+      "toolbarMount": [
+        "[class*=\"price-list\"]",
+        "[class*=\"module_price\"]",
+        "[class*=\"price-module\"]",
+        "[class*=\"ladder-price\"]"
+      ]
+    },
+    "imageSearch": {
+      "aliexpressTriggers": [
+        "[aria-label=\"Search by image\"]",
+        "[class*=\"picture-search-btn\"]",
+        "[class*=\"picSearch\"] [role=\"button\"]"
+      ],
+      "alibabaTriggers": [
+        ".image-search-full-screen-container",
+        ".file-upload-button",
+        ".image-search-icon",
+        "[class*=\"image-search\"] [role=\"button\"]"
+      ],
+      "amazonTriggers": [
+        "[aria-label*=\"upload\" i]",
+        "[aria-label*=\"camera\" i]",
+        "[aria-label*=\"search by image\" i]",
+        "[data-action*=\"upload\" i]",
+        "[class*=\"upload\" i] button",
+        "#nav-search-lens-button"
+      ]
+    }
+  }
+}
